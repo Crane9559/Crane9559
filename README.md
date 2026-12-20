@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey there, I'm Crane9559 🎸
 
-<!--
-**Crane9559/Crane9559** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer who is into jazz and bouldering
 
-Here are some ideas to get you started:
+I'm a DevOps engineer. Creating with code. Writing from Valencia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## These days
+
+- 📚 Learning Swift and Scala
+- 🧪 Exploring distributed systems
+- 🔨 Building a bot for personal use
+
+## Daily drivers
+
+- `Java & Kotlin`
+- `TypeScript`
+- `Java`
+- `TypeScript & Next.js`
+- `OCaml`
+- `C`
+- `Bash`
+
+_Thanks for stopping by!_
